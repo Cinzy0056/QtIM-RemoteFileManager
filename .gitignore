@@ -1,0 +1,28 @@
+# Qt build output
+build/
+build-*/
+cmake-build-*/
+*.pro.user
+*.pro.user.*
+*.qrc.bak
+
+# Binary / compiled files
+*.o
+*.a
+*.so
+*.dll
+*.exe
+
+# Log & temp
+*.log
+*.tmp
+*.cache
+
+# IDE
+.vs/
+.vscode/
+.idea/
+
+# System
+.DS_Store
+Thumbs.db
